@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="KONG">
-  <rect width="128" height="128" rx="24" fill="#f3f5f7"/>
-  <circle cx="64" cy="64" r="49" fill="#fff" stroke="#e0e4e8" stroke-width="2"/>
-  <g fill="#17212d">
-    <circle cx="64" cy="47" r="15"/>
-    <path d="M34 94c2.8-15.6 14.4-25 30-25s27.2 9.4 30 25c.4 2.3-1.4 4.3-3.8 4.3H37.8c-2.4 0-4.2-2-3.8-4.3Z"/>
-  </g>
-</svg>
